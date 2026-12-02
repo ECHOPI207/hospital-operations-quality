@@ -1,0 +1,87 @@
+{
+ "lambda_per_day": 137.08,
+ "expected_los": 5.36,
+ "littles_law_census": 734.4,
+ "severity_mix": {
+  "Low": 0.4009,
+  "Medium": 0.349,
+  "High": 0.2004,
+  "Critical": 0.0496
+ },
+ "replicates": 200,
+ "seed": 20261202,
+ "scenarios": [
+  {
+   "scenario": "Base",
+   "mean_census": 734.3,
+   "mean_census_p10": 728.7,
+   "mean_census_p90": 740.1,
+   "p95_census": 778.1,
+   "beds_for_85pct_mean": 864,
+   "beds_p95": 778,
+   "beds_p95_p10": 771,
+   "beds_p95_p90": 786,
+   "extra_beds_vs_base": 0
+  },
+  {
+   "scenario": "Demand +10%",
+   "mean_census": 807.7,
+   "mean_census_p10": 801.8,
+   "mean_census_p90": 813.0,
+   "p95_census": 852.7,
+   "beds_for_85pct_mean": 950,
+   "beds_p95": 852,
+   "beds_p95_p10": 844,
+   "beds_p95_p90": 862,
+   "extra_beds_vs_base": 74
+  },
+  {
+   "scenario": "Demand +20%",
+   "mean_census": 880.7,
+   "mean_census_p10": 875.0,
+   "mean_census_p90": 886.9,
+   "p95_census": 928.8,
+   "beds_for_85pct_mean": 1036,
+   "beds_p95": 928,
+   "beds_p95_p10": 921,
+   "beds_p95_p90": 938,
+   "extra_beds_vs_base": 150
+  },
+  {
+   "scenario": "LOS -10% all",
+   "mean_census": 669.3,
+   "mean_census_p10": 664.3,
+   "mean_census_p90": 674.7,
+   "p95_census": 711.2,
+   "beds_for_85pct_mean": 787,
+   "beds_p95": 711,
+   "beds_p95_p10": 704,
+   "beds_p95_p90": 719,
+   "extra_beds_vs_base": -67
+  },
+  {
+   "scenario": "LOS -20% High/Critical",
+   "mean_census": 652.4,
+   "mean_census_p10": 647.7,
+   "mean_census_p90": 657.3,
+   "p95_census": 693.8,
+   "beds_for_85pct_mean": 768,
+   "beds_p95": 693,
+   "beds_p95_p10": 687,
+   "beds_p95_p90": 701,
+   "extra_beds_vs_base": -85
+  },
+  {
+   "scenario": "Demand +20% & LOS -10%",
+   "mean_census": 802.8,
+   "mean_census_p10": 797.5,
+   "mean_census_p90": 808.4,
+   "p95_census": 848.6,
+   "beds_for_85pct_mean": 945,
+   "beds_p95": 848,
+   "beds_p95_p10": 841,
+   "beds_p95_p90": 856,
+   "extra_beds_vs_base": 70
+  }
+ ]
+}

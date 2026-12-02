@@ -1,0 +1,204 @@
+{
+ "risk_adjustment": {
+  "mortality": {
+   "events": 2433,
+   "rate_pct": 2.43,
+   "auc_with_los": 0.574,
+   "auc_without_los": 0.578,
+   "overdispersion_phi": 0.763,
+   "phi_no_los": 0.727,
+   "departments_inside_95": 10,
+   "departments_inside_998": 10,
+   "oe_range": [
+    0.891,
+    1.101
+   ],
+   "oe_range_no_los": [
+    0.894,
+    1.102
+   ]
+  },
+  "readmission": {
+   "events": 7477,
+   "rate_pct": 7.48,
+   "auc_with_los": 0.905,
+   "auc_without_los": 0.906,
+   "overdispersion_phi": 0.811,
+   "phi_no_los": 0.857,
+   "departments_inside_95": 9,
+   "departments_inside_998": 10,
+   "oe_range": [
+    0.953,
+    1.073
+   ],
+   "oe_range_no_los": [
+    0.955,
+    1.073
+   ]
+  }
+ },
+ "spc": {
+  "readmission": {
+   "pbar_pct": 7.48,
+   "months": 23,
+   "special_cause_months": []
+  },
+  "mortality": {
+   "pbar_pct": 2.43,
+   "months": 23,
+   "special_cause_months": []
+  },
+  "census": {
+   "median_steady": 735.0,
+   "mean_steady": 734.6,
+   "p95_steady": 773.0,
+   "max_steady": 805
+  }
+ },
+ "simulation": {
+  "lambda_per_day": 137.08,
+  "expected_los": 5.36,
+  "littles_law_census": 734.4,
+  "severity_mix": {
+   "Low": 0.4009,
+   "Medium": 0.349,
+   "High": 0.2004,
+   "Critical": 0.0496
+  },
+  "replicates": 200,
+  "seed": 20261202,
+  "scenarios": [
+   {
+    "scenario": "Base",
+    "mean_census": 734.3,
+    "mean_census_p10": 728.7,
+    "mean_census_p90": 740.1,
+    "p95_census": 778.1,
+    "beds_for_85pct_mean": 864,
+    "beds_p95": 778,
+    "beds_p95_p10": 771,
+    "beds_p95_p90": 786,
+    "extra_beds_vs_base": 0
+   },
+   {
+    "scenario": "Demand +10%",
+    "mean_census": 807.7,
+    "mean_census_p10": 801.8,
+    "mean_census_p90": 813.0,
+    "p95_census": 852.7,
+    "beds_for_85pct_mean": 950,
+    "beds_p95": 852,
+    "beds_p95_p10": 844,
+    "beds_p95_p90": 862,
+    "extra_beds_vs_base": 74
+   },
+   {
+    "scenario": "Demand +20%",
+    "mean_census": 880.7,
+    "mean_census_p10": 875.0,
+    "mean_census_p90": 886.9,
+    "p95_census": 928.8,
+    "beds_for_85pct_mean": 1036,
+    "beds_p95": 928,
+    "beds_p95_p10": 921,
+    "beds_p95_p90": 938,
+    "extra_beds_vs_base": 150
+   },
+   {
+    "scenario": "LOS -10% all",
+    "mean_census": 669.3,
+    "mean_census_p10": 664.3,
+    "mean_census_p90": 674.7,
+    "p95_census": 711.2,
+    "beds_for_85pct_mean": 787,
+    "beds_p95": 711,
+    "beds_p95_p10": 704,
+    "beds_p95_p90": 719,
+    "extra_beds_vs_base": -67
+   },
+   {
+    "scenario": "LOS -20% High/Critical",
+    "mean_census": 652.4,
+    "mean_census_p10": 647.7,
+    "mean_census_p90": 657.3,
+    "p95_census": 693.8,
+    "beds_for_85pct_mean": 768,
+    "beds_p95": 693,
+    "beds_p95_p10": 687,
+    "beds_p95_p90": 701,
+    "extra_beds_vs_base": -85
+   },
+   {
+    "scenario": "Demand +20% & LOS -10%",
+    "mean_census": 802.8,
+    "mean_census_p10": 797.5,
+    "mean_census_p90": 808.4,
+    "p95_census": 848.6,
+    "beds_for_85pct_mean": 945,
+    "beds_p95": 848,
+    "beds_p95_p10": 841,
+    "beds_p95_p90": 856,
+    "extra_beds_vs_base": 70
+   }
+  ]
+ },
+ "wait_time": {
+  "overall_mean_min": 152.0,
+  "overall_median_min": 152.0,
+  "pct_over_4h": 20.2,
+  "kruskal_H": 1.14,
+  "kruskal_p": 0.7675128371411285,
+  "spearman_rho": -0.001,
+  "spearman_p": 0.7486636567154943,
+  "median_low": 152.0,
+  "median_critical": 152.0,
+  "critical_waits_less": false,
+  "triage_gradient_present": false,
+  "by_severity": [
+   {
+    "severity": "Low",
+    "n": 40094,
+    "mean_min": 152.1,
+    "median_min": 152.0,
+    "p75_min": 227.0,
+    "p90_min": 271.0,
+    "pct_over_4h": 20.2
+   },
+   {
+    "severity": "Medium",
+    "n": 34904,
+    "mean_min": 152.0,
+    "median_min": 151.5,
+    "p75_min": 226.0,
+    "p90_min": 271.0,
+    "pct_over_4h": 20.2
+   },
+   {
+    "severity": "High",
+    "n": 20042,
+    "mean_min": 152.3,
+    "median_min": 153.0,
+    "p75_min": 227.0,
+    "p90_min": 271.0,
+    "pct_over_4h": 20.2
+   },
+   {
+    "severity": "Critical",
+    "n": 4960,
+    "mean_min": 150.9,
+    "median_min": 152.0,
+    "p75_min": 226.0,
+    "p90_min": 272.1,
+    "pct_over_4h": 20.4
+   }
+  ]
+ },
+ "scorecard": {
+  "green_cells": 39,
+  "amber_cells": 1,
+  "red_cells": 0,
+  "amber_departments": [
+   "Cardiology"
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "overall_mean_min": 152.0,
+ "overall_median_min": 152.0,
+ "pct_over_4h": 20.2,
+ "kruskal_H": 1.14,
+ "kruskal_p": 0.7675128371411285,
+ "spearman_rho": -0.001,
+ "spearman_p": 0.7486636567154943,
+ "median_low": 152.0,
+ "median_critical": 152.0,
+ "critical_waits_less": false,
+ "triage_gradient_present": false,
+ "by_severity": [
+  {
+   "severity": "Low",
+   "n": 40094,
+   "mean_min": 152.1,
+   "median_min": 152.0,
+   "p75_min": 227.0,
+   "p90_min": 271.0,
+   "pct_over_4h": 20.2
+  },
+  {
+   "severity": "Medium",
+   "n": 34904,
+   "mean_min": 152.0,
+   "median_min": 151.5,
+   "p75_min": 226.0,
+   "p90_min": 271.0,
+   "pct_over_4h": 20.2
+  },
+  {
+   "severity": "High",
+   "n": 20042,
+   "mean_min": 152.3,
+   "median_min": 153.0,
+   "p75_min": 227.0,
+   "p90_min": 271.0,
+   "pct_over_4h": 20.2
+  },
+  {
+   "severity": "Critical",
+   "n": 4960,
+   "mean_min": 150.9,
+   "median_min": 152.0,
+   "p75_min": 226.0,
+   "p90_min": 272.1,
+   "pct_over_4h": 20.4
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "mortality": {
+  "events": 2433,
+  "rate_pct": 2.43,
+  "auc_with_los": 0.574,
+  "auc_without_los": 0.578,
+  "overdispersion_phi": 0.763,
+  "phi_no_los": 0.727,
+  "departments_inside_95": 10,
+  "departments_inside_998": 10,
+  "oe_range": [
+   0.891,
+   1.101
+  ],
+  "oe_range_no_los": [
+   0.894,
+   1.102
+  ]
+ },
+ "readmission": {
+  "events": 7477,
+  "rate_pct": 7.48,
+  "auc_with_los": 0.905,
+  "auc_without_los": 0.906,
+  "overdispersion_phi": 0.811,
+  "phi_no_los": 0.857,
+  "departments_inside_95": 9,
+  "departments_inside_998": 10,
+  "oe_range": [
+   0.953,
+   1.073
+  ],
+  "oe_range_no_los": [
+   0.955,
+   1.073
+  ]
+ }
+}

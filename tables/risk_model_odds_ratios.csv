@@ -1,0 +1,29 @@
+outcome,term,odds_ratio,ci_low,ci_high,p_value
+Mortality,const,0.016,0.013,0.019,0.0
+Mortality,Age,0.999,0.998,1.0,0.16182354085594508
+Mortality,severity_weight,1.047,0.967,1.133,0.25844596018618493
+Mortality,los_days,1.064,1.051,1.076,1.9470089301743066e-25
+Mortality,Diagnosis_Cancer,1.027,0.854,1.234,0.7782681860056059
+Mortality,Diagnosis_Diabetes,1.037,0.862,1.247,0.7013710195001235
+Mortality,Diagnosis_Fracture,1.009,0.838,1.215,0.9208502835753564
+Mortality,Diagnosis_Heart Disease,1.075,0.896,1.289,0.4376539612019801
+Mortality,Diagnosis_Hypertension,1.1,0.917,1.319,0.3043754458286264
+Mortality,Diagnosis_Infection,1.032,0.858,1.241,0.737332591646331
+Mortality,Diagnosis_Kidney Disease,1.094,0.912,1.312,0.33287927980859966
+Mortality,Diagnosis_Pneumonia,1.039,0.864,1.249,0.6824738121078162
+Mortality,Diagnosis_Stroke,1.095,0.914,1.313,0.3243370795830004
+Mortality,Gender_Male,0.943,0.87,1.022,0.15460655031582685
+Readmission,const,0.0,0.0,0.0,0.0
+Readmission,Age,1.0,0.999,1.001,0.5108836018383277
+Readmission,severity_weight,12.201,11.462,12.987,0.0
+Readmission,los_days,0.918,0.912,0.925,2.0018018741200318e-139
+Readmission,Diagnosis_Cancer,0.971,0.861,1.095,0.626790471922686
+Readmission,Diagnosis_Diabetes,0.954,0.845,1.076,0.44376761097373363
+Readmission,Diagnosis_Fracture,0.96,0.851,1.084,0.5098390140414922
+Readmission,Diagnosis_Heart Disease,0.979,0.868,1.103,0.7265713025669533
+Readmission,Diagnosis_Hypertension,0.959,0.85,1.082,0.4936511328174146
+Readmission,Diagnosis_Infection,0.92,0.815,1.039,0.17982416704420545
+Readmission,Diagnosis_Kidney Disease,0.871,0.771,0.984,0.02685641760014071
+Readmission,Diagnosis_Pneumonia,0.886,0.784,1.001,0.052259084202534556
+Readmission,Diagnosis_Stroke,0.861,0.762,0.972,0.015851299106182024
+Readmission,Gender_Male,1.006,0.953,1.063,0.8155629496435364

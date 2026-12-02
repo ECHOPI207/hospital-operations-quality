@@ -1,0 +1,11 @@
+Department,admissions,observed,expected,oe_ratio,oe_ci_low,oe_ci_high,funnel_95_low,funnel_95_high,funnel_998_low,funnel_998_high,inside_95,inside_998,outcome,overdispersion_phi
+Cardiology,10025,811,756.009689326505,1.073,1.0,1.149,0.929,1.071,0.888,1.112,False,True,Readmission,0.857
+Dermatology,10205,729,753.5472153334163,0.967,0.898,1.04,0.929,1.071,0.887,1.113,True,True,Readmission,0.857
+Emergency,10002,753,751.7137733644503,1.002,0.931,1.076,0.929,1.071,0.887,1.113,True,True,Readmission,0.857
+General Surgery,9889,723,757.1541682754987,0.955,0.887,1.027,0.929,1.071,0.888,1.112,True,True,Readmission,0.857
+Gynecology,10001,759,766.989681860458,0.99,0.92,1.063,0.929,1.071,0.888,1.112,True,True,Readmission,0.857
+ICU,9987,756,764.4431736057224,0.989,0.92,1.062,0.929,1.071,0.888,1.112,True,True,Readmission,0.857
+Neurology,10049,720,729.5723047405099,0.987,0.916,1.062,0.927,1.073,0.886,1.114,True,True,Readmission,0.857
+Oncology,10063,751,724.5310634695738,1.037,0.964,1.113,0.927,1.073,0.885,1.115,True,True,Readmission,0.857
+Orthopedics,9939,724,728.9112835499682,0.993,0.922,1.068,0.927,1.073,0.886,1.114,True,True,Readmission,0.857
+Pediatrics,9840,751,744.0837889442564,1.009,0.938,1.084,0.928,1.072,0.887,1.113,True,True,Readmission,0.857

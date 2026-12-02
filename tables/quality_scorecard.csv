@@ -1,0 +1,11 @@
+department,admissions,oe_mortality,rag_mortality,oe_readmission,rag_readmission,spc_special_cause_months,rag_spc,mean_occupancy_pct,peak_occupancy_pct,rag_occupancy,case_mix_index
+Cardiology,10025,1.101,Green,1.073,Amber,0,Green,60.1,84.7,Green,1.9
+Dermatology,10205,1.037,Green,0.967,Green,0,Green,60.8,84.7,Green,1.9
+Emergency,10002,1.022,Green,0.998,Green,0,Green,62.7,84.8,Green,1.9
+General Surgery,9889,1.03,Green,0.953,Green,0,Green,63.0,84.8,Green,1.91
+Gynecology,10001,0.959,Green,0.996,Green,0,Green,57.3,84.9,Green,1.92
+ICU,9987,1.0,Green,0.987,Green,0,Green,55.6,84.4,Green,1.91
+Neurology,10049,0.963,Green,0.99,Green,0,Green,62.0,85.0,Green,1.88
+Oncology,10063,1.008,Green,1.027,Green,0,Green,56.7,84.6,Green,1.88
+Orthopedics,9939,0.891,Green,1.002,Green,0,Green,61.8,85.0,Green,1.88
+Pediatrics,9840,0.989,Green,1.008,Green,0,Green,62.1,84.8,Green,1.9
