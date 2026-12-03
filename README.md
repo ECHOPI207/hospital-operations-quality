@@ -1,5 +1,7 @@
 # Hospital Operations & Quality Intelligence
 
+[![CI](https://github.com/ECHOPI207/hospital-operations-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/hospital-operations-quality/actions/workflows/ci.yml)
+
 Funnel plots, SPC and a bed-demand simulation: which departments truly differ, and what +20% demand costs.
 
 ## What it does
