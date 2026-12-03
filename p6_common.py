@@ -9,7 +9,9 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).parent
-P10_CLEAN = HERE.parent / "p10-hospital-kpi-dashboard" / "data" / "clean"
+P10_CLEAN = HERE / "data"
+if not (P10_CLEAN / "admissions_clean.csv.gz").exists():  # fallback: sibling checkout
+    P10_CLEAN = HERE.parent / "p10-hospital-kpi-dashboard" / "data" / "clean"
 TABLES = HERE / "tables"
 FIGURES = HERE / "figures"
 TABLES.mkdir(exist_ok=True)
