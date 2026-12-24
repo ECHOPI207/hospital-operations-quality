@@ -1,0 +1,41 @@
+{
+ "rows": 100000,
+ "distinct_patients": 100000,
+ "patients_with_more_than_one_admission": 0,
+ "median_age_by_department": {
+  "Cardiology": 48.0,
+  "Dermatology": 47.0,
+  "Emergency": 47.0,
+  "General Surgery": 47.0,
+  "Gynecology": 47.0,
+  "ICU": 47.0,
+  "Neurology": 48.0,
+  "Oncology": 47.0,
+  "Orthopedics": 48.0,
+  "Pediatrics": 48.0
+ },
+ "median_age_spread_years": 1.0,
+ "pct_male_by_department": {
+  "Cardiology": 49.7,
+  "Dermatology": 50.5,
+  "Emergency": 50.8,
+  "General Surgery": 50.9,
+  "Gynecology": 50.8,
+  "ICU": 50.6,
+  "Neurology": 49.7,
+  "Oncology": 50.1,
+  "Orthopedics": 50.8,
+  "Pediatrics": 50.1
+ },
+ "pct_male_spread": 1.2,
+ "readmission_pct_by_severity": {
+  "Critical": 28.7,
+  "High": 30.2,
+  "Low": 0.0,
+  "Medium": 0.0
+ },
+ "severities_with_no_readmission": [
+  "Low",
+  "Medium"
+ ]
+}

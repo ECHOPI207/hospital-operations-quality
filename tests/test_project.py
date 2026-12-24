@@ -303,3 +303,51 @@ def test_20_wait_time_null_finding_recorded():
     sim = pd.read_csv(HERE / "tables/simulation_scenarios.csv").set_index("scenario")
     s = json.loads((HERE / "summary.json").read_text())
     assert (s["wait_time"]["triage_gradient_present"] is False), "wait-time null finding recorded"
+
+
+# --- what the source file can and cannot support --------------------------
+# The analyses here compare departments and track readmission. These tests
+# record what the data actually contains, so the README's caveats cannot drift
+# away from it, and so a real dataset dropped in later fails loudly instead of
+# inheriting the caveats.
+
+def test_no_patient_is_admitted_twice():
+    import json as _json
+    from pathlib import Path as _Path
+    root = _Path(__file__).resolve().parents[1]
+    c = _json.loads((root / "data_characterisation.json").read_text())
+    assert c["distinct_patients"] == c["rows"], (
+        "every row is a different patient, so nothing in this file is a readmission "
+        "in the sense the measure means")
+    assert c["patients_with_more_than_one_admission"] == 0
+
+
+def test_departments_are_one_population():
+    import json as _json
+    from pathlib import Path as _Path
+    root = _Path(__file__).resolve().parents[1]
+    c = _json.loads((root / "data_characterisation.json").read_text())
+    assert c["median_age_spread_years"] <= 2, (
+        "median age spans %s years across the departments, Paediatrics included, so "
+        "there is no case-mix difference for a funnel plot to find"
+        % c["median_age_spread_years"])
+    assert c["pct_male_spread"] <= 3, (
+        "the male share spans %s points, Gynaecology included"
+        % c["pct_male_spread"])
+
+
+def test_readmission_is_a_function_of_severity():
+    import json as _json
+    from pathlib import Path as _Path
+    root = _Path(__file__).resolve().parents[1]
+    c = _json.loads((root / "data_characterisation.json").read_text())
+    assert set(c["severities_with_no_readmission"]) == {"Low", "Medium"}, (
+        "readmission is 0% for Low and Medium by construction")
+
+
+def test_readme_states_what_the_data_is():
+    from pathlib import Path as _Path
+    text = (_Path(__file__).resolve().parents[1] / "README.md").read_text()
+    assert "What this data is" in text
+    assert "not a bed recommendation" in text, (
+        "the simulation result is given as a model demonstration")
