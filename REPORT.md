@@ -17,11 +17,12 @@ limits (95% and 99.8%, overdispersion-adjusted):
   **all 10 departments inside the 95% limits** (phi = 0.763,
   under-dispersed — less variation than Poisson, a synthetic-generator signature).
 - **Readmission:** O/E 0.953–1.073;
-  9 of 10 inside 95%; **Cardiology (O/E 1.073) sits outside 95% but inside
-  99.8%** — an alert to watch, not an alarm. The no-LOS sensitivity gives the
-  same picture, so the finding is not a LOS-adjustment artifact.
+  9 of 10 inside 95%; **Cardiology (O/E 1.073) sits just outside 95% and
+  inside 99.8%**. Across twenty comparisons about one such crossing is expected
+  by chance, so this is noise, not a finding. The no-LOS sensitivity gives the
+  same picture.
 Honest reading: there is no department-level quality signal to chase in this
-data beyond Cardiology's mild readmission alert. The value delivered is the
+data, Cardiology's readmission included. The value delivered is the
 method — in a real feed this is exactly how a genuine outlier would surface.
 
 ## SPC (p-charts, 23 full months)
