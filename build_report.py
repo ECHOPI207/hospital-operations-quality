@@ -49,6 +49,11 @@ def funnel(oe, title, name):
     save(fig, name)
 
 
+def flagged_months(m):
+    """Months with a special-cause rule. A blank cell reads back from CSV as NaN."""
+    return m[m["special_cause"].fillna("") != ""]
+
+
 def pchart_fig(m, title, name):
     fig, ax = plt.subplots(figsize=(7.4, 3.6))
     x = range(len(m))
@@ -57,7 +62,7 @@ def pchart_fig(m, title, name):
                label=f"Centre {100 * m['pbar'].iloc[0]:.2f}%")
     ax.plot(x, 100 * m["ucl"], color=RUST, ls="--", lw=1.2, label="3-sigma limits")
     ax.plot(x, 100 * m["lcl"], color=RUST, ls="--", lw=1.2)
-    flagged = m[m["special_cause"] != ""]
+    flagged = flagged_months(m)
     if len(flagged):
         ax.scatter(flagged.index, 100 * flagged["p"], color=RUST, s=90, zorder=4,
                    label="Special cause")
@@ -66,7 +71,9 @@ def pchart_fig(m, title, name):
                         xytext=(0, 8), textcoords="offset points", ha="center")
     ax.set_xticks(list(x)); ax.set_xticklabels(m["month"], rotation=60, fontsize=7)
     ax.set_title(title, loc="left", fontweight="bold")
-    ax.set_ylabel("%"); ax.legend(frameon=False, fontsize=8, ncol=2)
+    ax.set_ylabel("%")
+    ax.legend(frameon=False, fontsize=8, ncol=4, loc="lower center",
+              bbox_to_anchor=(0.5, 0.1))
     ax.spines[["top", "right"]].set_visible(False)
     save(fig, name)
 
@@ -166,11 +173,12 @@ limits (95% and 99.8%, overdispersion-adjusted):
   **all 10 departments inside the 95% limits** (phi = {risk['mortality']['overdispersion_phi']},
   under-dispersed — less variation than Poisson, a synthetic-generator signature).
 - **Readmission:** O/E {risk['readmission']['oe_range'][0]}–{risk['readmission']['oe_range'][1]};
-  9 of 10 inside 95%; **Cardiology (O/E 1.073) sits outside 95% but inside
-  99.8%** — an alert to watch, not an alarm. The no-LOS sensitivity gives the
-  same picture, so the finding is not a LOS-adjustment artifact.
+  9 of 10 inside 95%; **Cardiology (O/E 1.073) sits just outside 95% and
+  inside 99.8%**. Across twenty comparisons about one such crossing is expected
+  by chance, so this is noise, not a finding. The no-LOS sensitivity gives the
+  same picture.
 Honest reading: there is no department-level quality signal to chase in this
-data beyond Cardiology's mild readmission alert. The value delivered is the
+data, Cardiology's readmission included. The value delivered is the
 method — in a real feed this is exactly how a genuine outlier would surface.
 
 ## SPC (p-charts, 23 full months)
@@ -300,7 +308,8 @@ records, Apache 2.0), reused read-only.
              Paragraph(f"Mortality: all 10 departments inside 95% funnel limits "
                        f"(O/E {risk['mortality']['oe_range'][0]}–{risk['mortality']['oe_range'][1]}) — "
                        "no outlier signal, honestly reported. Readmission: Cardiology "
-                       "O/E 1.073 breaches 95% but not 99.8% (alert, not alarm). SPC: "
+                       "O/E 1.073 is just past 95% and inside 99.8%, which chance "
+                       "alone explains across twenty comparisons. SPC: "
                        "zero special-cause months in 23 months — a stable process. "
                        f"Simulation: base need {int(sim_rows.loc['Base', 'beds_p95'])} beds "
                        f"(p95 census); +20% demand needs "

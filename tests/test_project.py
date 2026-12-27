@@ -351,3 +351,13 @@ def test_readme_states_what_the_data_is():
     assert "What this data is" in text
     assert "not a bed recommendation" in text, (
         "the simulation result is given as a model demonstration")
+
+
+def test_p_charts_flag_only_months_with_a_rule():
+    from build_report import flagged_months
+    for outcome in ("readmission", "mortality"):
+        m = pd.read_csv(HERE / "tables" / f"pchart_{outcome}.csv")
+        assert len(m) == 23 and flagged_months(m).empty, outcome
+    m["special_cause"] = m["special_cause"].astype(object)
+    m.loc[3, "special_cause"] = "R1"
+    assert flagged_months(m).index.tolist() == [3]
