@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 *.sqlite-journal
 .DS_Store
+# Built by build_report.py; CASE_STUDY.pdf is the full published report
+CASE_STUDY_SHORT.pdf

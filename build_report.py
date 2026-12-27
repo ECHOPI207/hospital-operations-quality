@@ -1,4 +1,4 @@
-"""Build P6 figures, summary.json, report, dictionary and case-study PDF."""
+"""Build P6 figures, summary.json, report, dictionary and short case-study PDF."""
 import json
 from pathlib import Path
 
@@ -287,7 +287,7 @@ records, Apache 2.0), reused read-only.
     title = ParagraphStyle("t", parent=styles["Title"], textColor=colors.HexColor(NAVY), fontSize=17)
     h2 = ParagraphStyle("h2", parent=styles["Heading2"], textColor=colors.HexColor(NAVY))
     body = ParagraphStyle("b", parent=styles["BodyText"], leading=15)
-    doc = SimpleDocTemplate(str(HERE / "CASE_STUDY.pdf"), pagesize=A4,
+    doc = SimpleDocTemplate(str(HERE / "CASE_STUDY_SHORT.pdf"), pagesize=A4,
                             leftMargin=1.8 * cm, rightMargin=1.8 * cm,
                             topMargin=1.6 * cm, bottomMargin=1.6 * cm,
                             title="Operations & Quality Intelligence — Case Study", author="")
@@ -344,7 +344,7 @@ records, Apache 2.0), reused read-only.
                         "capacity_simulation.py → wait_time_analysis.py → scorecard.py → "
                         "build_report.py → test_project.py", body)]
     doc.build(story)
-    print("built figures, summary.json, REPORT.md, DATA_DICTIONARY.md, CASE_STUDY.pdf")
+    print("built figures, summary.json, REPORT.md, DATA_DICTIONARY.md, CASE_STUDY_SHORT.pdf")
 
 
 if __name__ == "__main__":
